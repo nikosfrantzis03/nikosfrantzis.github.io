@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Nikos Frantzis | Junior Tech Specialist</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #060a14;
+      --card: #0e1628;
+      --accent: #00f5ff;
+      --accent-soft: rgba(0,245,255,0.15);
+      --text: #ffffff;
+      --muted: #9aa4c7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #0b1225, var(--bg));
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* ===== HERO ===== */
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-family: 'Orbitron', sans-serif;
+      font-size: 3.2rem;
+      color: var(--accent);
+      letter-spacing: 3px;
+    }
+
+    header h2 {
+      margin-top: 15px;
+      font-weight: 400;
+      color: var(--muted);
+    }
+
+    header p {
+      margin-top: 25px;
+      max-width: 680px;
+      color: var(--muted);
+    }
+
+    .scroll {
+      margin-top: 50px;
+      font-size: 0.85rem;
+      color: var(--accent);
+      opacity: 0.8;
+    }
+
+    /* ===== MAIN ===== */
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px 80px;
+      display: grid;
+      gap: 40px;
+    }
+
+    section {
+      background: linear-gradient(180deg, var(--card), #0b1223);
+      border-radius: 18px;
+      padding: 35px;
+      position: relative;
+      box-shadow: 0 0 40px rgba(0,245,255,0.05);
+      opacity: 0;
+      animation: fadeUp 0.8s ease forwards;
+    }
+
+    section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 18px;
+      border: 1px solid var(--accent-soft);
+      pointer-events: none;
+    }
+
+    section h3 {
+      font-family: 'Orbitron', sans-serif;
+      color: var(--accent);
+      letter-spacing: 1.5px;
+      margin-bottom: 20px;
+    }
+
+    section p, section li {
+      color: var(--muted);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    /* ===== SKILLS ===== */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 15px;
+    }
+
+    .skill {
+      background: rgba(0,245,255,0.05);
+      border: 1px solid var(--accent-soft);
+      padding: 14px;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    /* ===== EXPERIENCE ===== */
+    .job {
+      margin-bottom: 22px;
+    }
+
+    .job span {
+      color: var(--accent);
+      font-size: 0.85rem;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    section:nth-child(1) { animation-delay: 0.1s; }
+    section:nth-child(2) { animation-delay: 0.2s; }
+    section:nth-child(3) { animation-delay: 0.3s; }
+    section:nth-child(4) { animation-delay: 0.4s; }
+    section:nth-child(5) { animation-delay: 0.5s; }
+
+    @keyframes fadeUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Nikos Frantzis</h1>
+    <h2>Junior Web & Technical Specialist</h2>
+    <p>
+      Junior-level tech-oriented professional with a strong interest in web technologies,
+      IT systems, and practical technical solutions. Reliable, adaptable, and motivated
+      to grow through hands-on technical work.
+    </p>
+    <div class="scroll">▼ Scroll Down</div>
+  </div>
+</header>
+
+<main>
+
+  <section>
+    <h3>About Me</h3>
+    <p>
+      I am a junior-level technical professional with knowledge of web development
+      and a solid understanding of general IT concepts. I am seeking entry-level
+      opportunities in technical, IT support, or web-related roles where responsibility,
+      problem-solving, and continuous learning are valued.
+    </p>
+  </section>
+
+  <section>
+    <h3>Technical Skills</h3>
+    <div class="skills">
+      <div class="skill">HTML / CSS</div>
+      <div class="skill">JavaScript (Basics)</div>
+      <div class="skill">Responsive Web Design</div>
+      <div class="skill">UI / UX Fundamentals</div>
+      <div class="skill">Basic IT Support</div>
+      <div class="skill">Hardware & Software Troubleshooting</div>
+      <div class="skill">Windows</div>
+      <div class="skill">Networking Fundamentals</div>
+      <div class="skill">Problem Solving</div>
+    </div>
+  </section>
+
+  <section>
+    <h3>Experience & Projects</h3>
+
+    <div class="job">
+      <strong>Personal Learning Projects</strong><br>
+      <span>Junior Level</span>
+      <p>
+        Small personal projects focused on learning modern web technologies,
+        responsive layouts, UI structure, and basic interactivity using HTML,
+        CSS, and JavaScript.
+      </p>
+    </div>
+
+    <div class="job">
+      <strong>Technical & General IT Work</strong><br>
+      <span>Entry Level</span>
+      <p>
+        Hands-on experience with basic technical support, troubleshooting,
+        system setup, and problem resolution in technical environments.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h3>Education</h3>
+    <ul>
+      <li>WRITE YOUR EDUCATION HERE (School / Course / Year)</li>
+      <li>Online Courses / Self-Learning (Optional)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>Contact</h3>
+    <p>
+      Email: nikosfrantzis7@gmail.com<br>
+      Phone: +30 6973848898<br>
+      GitHub: YOUR_GITHUB<br>
+      LinkedIn: https://www.linkedin.com/in/nikos-frantzis-5012ba278/
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 • Personal Tech CV Website
+</footer>
+
+</body>
+</html>
